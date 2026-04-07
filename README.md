@@ -128,12 +128,6 @@ This is not a gym management system, but a **scalable online coaching ecosystem*
 
 ---
 
-## 📷 Diagram
-
-> (Attach your ER diagram image or link here)
-
----
-
 ## ✅ Evaluation Readiness
 
 This design satisfies:
